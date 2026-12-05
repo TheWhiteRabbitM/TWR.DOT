@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15258833,
-  "updatedAt": "2026-12-05T01:54:46.113Z",
+  "lastBlock": 15264833,
+  "updatedAt": "2026-12-05T10:49:04.886Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [],
@@ -14,7 +14,7 @@
     "publishedAt": "2026-08-23T07:15:23.605Z"
   },
   "liveness": {
-    "updatedAt": "2026-12-05T02:02:45.000Z",
+    "updatedAt": "2026-12-05T10:56:26.000Z",
     "confirmRuns": 2,
     "state": {
       "ajedreztest01": "alive",
@@ -257,7 +257,7 @@
     ]
   },
   "changes": {
-    "updatedAt": "2026-12-05T02:02:46.000Z",
+    "updatedAt": "2026-12-05T10:56:26.000Z",
     "bootstrapped": true,
     "names": {
       "aaaaaaaaa": {
@@ -614,9 +614,9 @@
         "live": "alive"
       },
       "dot-store": {
-        "contenthash": "bafybeigj6ybb5y62ajby5n5q3cfw3min6vqkukuj4kk2xyyhafpp3cjb2i",
-        "updateCount": 464,
-        "changedAt": 1796436166,
+        "contenthash": "bafybeidcatpzanhfc26lxfzlojrwqn3ljhi7s7q7p4vlngmkgpvvat3ipm",
+        "updateCount": 465,
+        "changedAt": 1796468186,
         "live": "alive"
       },
       "dotcatalog": {
