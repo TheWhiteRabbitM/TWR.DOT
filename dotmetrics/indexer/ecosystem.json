@@ -1,14 +1,14 @@
 {
-  "measuredAt": 1796547648,
-  "headBlock": 16669069,
+  "measuredAt": 1796580180,
+  "headBlock": 16685104,
   "windowBlocks": 151,
   "windowSeconds": 300,
-  "contractEvents": 14,
+  "contractEvents": 15,
   "activeContracts": 6,
-  "contractCalls": 14,
+  "contractCalls": 23,
   "topCaller": {
     "address": "0x216db17653c22dcb9a4d387b1e45f57102a30ca7",
-    "calls": 14,
+    "calls": 15,
     "reverts": 0
   },
   "reverts": 0,
@@ -35,11 +35,11 @@
     },
     {
       "address": "0x78d2b449e93a9117ad6460610108c2ebf6c855bc",
-      "events": 1
+      "events": 2
     }
   ],
   "perContract": {
-    "headBlock": 16669069,
+    "headBlock": 16685104,
     "windowBlocks": 151,
     "windowSeconds": 300,
     "events": {
@@ -48,7 +48,7 @@
       "0x0d78e5414aa8c45f40e4c40b0c862ff0486e3262": 3,
       "0xdf37c7be00c52b8872277f16217bd92dd7960010": 2,
       "0x151f1de8dac967fba72f594bc64ca1fbe0083254": 2,
-      "0x78d2b449e93a9117ad6460610108c2ebf6c855bc": 1
+      "0x78d2b449e93a9117ad6460610108c2ebf6c855bc": 2
     }
   }
 }

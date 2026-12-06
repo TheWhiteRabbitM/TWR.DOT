@@ -1803,13 +1803,11 @@
     "why": []
   },
   "vpn-market": {
-    "category": "finance",
-    "source": "derived:manifest",
-    "confidence": "high",
+    "category": "other",
+    "source": "unclassified",
+    "confidence": "none",
     "why": [
-      "escrow",
-      "market~",
-      "marketplace"
+      "market~"
     ]
   },
   "vvvvvvvvv": {
