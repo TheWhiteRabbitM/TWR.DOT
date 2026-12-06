@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15276833,
-  "updatedAt": "2026-12-06T01:05:26.862Z",
+  "lastBlock": 15282833,
+  "updatedAt": "2026-12-06T08:57:55.565Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [],
@@ -14,7 +14,7 @@
     "publishedAt": "2026-08-23T07:15:23.605Z"
   },
   "liveness": {
-    "updatedAt": "2026-12-06T01:13:42.000Z",
+    "updatedAt": "2026-12-06T09:03:30.000Z",
     "confirmRuns": 2,
     "state": {
       "ajedreztest01": "alive",
@@ -234,7 +234,6 @@
       "aggr-trade": "alive",
       "hello-devnet": "alive",
       "paidaccess": "alive",
-      "vpn-market": "alive",
       "fino-dsantos": "alive",
       "fino-dsantos00": "alive"
     },
@@ -257,7 +256,7 @@
     ]
   },
   "changes": {
-    "updatedAt": "2026-12-06T01:13:42.000Z",
+    "updatedAt": "2026-12-06T09:03:31.000Z",
     "bootstrapped": true,
     "names": {
       "aaaaaaaaa": {
@@ -614,9 +613,9 @@
         "live": "alive"
       },
       "dot-store": {
-        "contenthash": "bafybeieieojfcvgeinpbmezyopw3zg6m56hydzmy5c3xgyh36rio5nekn4",
-        "updateCount": 467,
-        "changedAt": 1796519622,
+        "contenthash": "bafybeia6vne7bqdl6m6ql7qrwhkzjof6wyp6ls47cofj47ejytosnnkcsi",
+        "updateCount": 468,
+        "changedAt": 1796547811,
         "live": "alive"
       },
       "dotcatalog": {
@@ -1235,9 +1234,9 @@
         "live": "alive"
       },
       "peoplebook": {
-        "contenthash": "bafybeia36oj7iaz6r6vmjnaxapfnhpumvgnlh6b3bw7slfq6z5qos2uioy",
-        "updateCount": 88,
-        "changedAt": 1796519622,
+        "contenthash": "bafybeifqig5oratgvsbxeqm2bwc6i5jwwelse33ehempqcftuz3pjpujgi",
+        "updateCount": 89,
+        "changedAt": 1796547811,
         "live": "alive"
       },
       "peoplewiki": {
@@ -1612,9 +1611,9 @@
         "live": "alive"
       },
       "vpn-market": {
-        "contenthash": "bafybeig4p2pvcxcyh37waw4dmb2xly3ldewgfh3ob2dpaje47ni2ujfqci",
+        "contenthash": "",
         "updateCount": 0,
-        "live": "alive"
+        "live": "unknown"
       },
       "vvvvvvvvv": {
         "contenthash": "",

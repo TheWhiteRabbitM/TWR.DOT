@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796519622,
+  "generatedAt": 1796547811,
   "count": 279,
   "apps": [
     {
@@ -2507,9 +2507,9 @@
     {
       "label": "vpn-market",
       "domain": "vpn-market.dot",
-      "displayName": "VPN 集市",
-      "description": "Anonymous VPN marketplace prototype: sellers list WireGuard/Xray/Shadowsocks nodes, buyers pay into escrow released per second, configs delivered end-to-end encrypted on-chain.",
-      "tier": 0,
+      "displayName": "",
+      "description": "",
+      "tier": 2,
       "firstSeenAt": null,
       "url": "https://vpn-market.dev-dot.li"
     }
