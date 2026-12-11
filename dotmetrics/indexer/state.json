@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15336833,
-  "updatedAt": "2026-12-10T09:45:38.399Z",
+  "lastBlock": 15342833,
+  "updatedAt": "2026-12-11T03:35:02.612Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [],
@@ -14,7 +14,7 @@
     "publishedAt": "2026-08-23T07:15:23.605Z"
   },
   "liveness": {
-    "updatedAt": "2026-12-10T09:52:05.000Z",
+    "updatedAt": "2026-12-11T03:40:35.000Z",
     "confirmRuns": 2,
     "state": {
       "ajedreztest01": "alive",
@@ -256,7 +256,7 @@
     ]
   },
   "changes": {
-    "updatedAt": "2026-12-10T09:52:05.000Z",
+    "updatedAt": "2026-12-11T03:40:36.000Z",
     "bootstrapped": true,
     "names": {
       "aaaaaaaaa": {
@@ -613,9 +613,9 @@
         "live": "alive"
       },
       "dot-store": {
-        "contenthash": "bafybeigqkwp4udqoznyvovxgwslz5ngcd3tiafudxl3d3dpd2r7qglfhzm",
-        "updateCount": 477,
-        "changedAt": 1796896325,
+        "contenthash": "bafybeigrwcavwyyf263k3hlz6xigrajcijlqcbyrh7fsoprha3hxkkdu7y",
+        "updateCount": 478,
+        "changedAt": 1796960436,
         "live": "alive"
       },
       "dotcatalog": {
@@ -1234,9 +1234,9 @@
         "live": "alive"
       },
       "peoplebook": {
-        "contenthash": "bafybeierehcfjas3zr5nmm6duq4v7cj644berjdilixvp2b4yqmolcs6vm",
-        "updateCount": 93,
-        "changedAt": 1796762490,
+        "contenthash": "bafybeig7gnvtu3e45gilc4z7buu3ox4zeuglfk4kn4bbdjkzzpeq7cstkq",
+        "updateCount": 94,
+        "changedAt": 1796960436,
         "live": "alive"
       },
       "peoplewiki": {
