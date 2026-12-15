@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15372833,
-  "updatedAt": "2026-12-14T08:02:07.009Z",
+  "lastBlock": 15378833,
+  "updatedAt": "2026-12-15T05:16:56.377Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [],
@@ -14,7 +14,7 @@
     "publishedAt": "2026-08-23T07:15:23.605Z"
   },
   "liveness": {
-    "updatedAt": "2026-12-14T08:08:58.000Z",
+    "updatedAt": "2026-12-15T05:25:17.000Z",
     "confirmRuns": 2,
     "state": {
       "ajedreztest01": "alive",
@@ -256,7 +256,7 @@
     ]
   },
   "changes": {
-    "updatedAt": "2026-12-14T08:08:58.000Z",
+    "updatedAt": "2026-12-15T05:25:17.000Z",
     "bootstrapped": true,
     "names": {
       "aaaaaaaaa": {
@@ -406,9 +406,9 @@
         "live": "alive"
       },
       "chirponchain": {
-        "contenthash": "bafybeihhzkvs72yeemribjxdicrilowarffouhpjlauofef6yfats55bsq",
-        "updateCount": 24,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeigwncyo3a3okoiwne246sjcz5eucqvocczxxr2u6ladocd4fucbxu",
+        "updateCount": 25,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "chirpwatch": {
@@ -561,9 +561,9 @@
         "live": "alive"
       },
       "discreetly": {
-        "contenthash": "bafybeib5wgbib3kfiiiwz5o7bqhvn6zsk7mjiia6boocudzwhfrdzt4t7q",
-        "updateCount": 17,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeicyphl5f3viktdh2zsj3l2o3tmp44wlgsbneh3qdsz7pgbrcqljcy",
+        "updateCount": 18,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "docs": {
@@ -613,9 +613,9 @@
         "live": "alive"
       },
       "dot-store": {
-        "contenthash": "bafybeicjbwqywkbwrlqmxufr6f3ojqqlkyqikrr6reliqek7xki5hjzkfq",
-        "updateCount": 483,
-        "changedAt": 1797235738,
+        "contenthash": "bafybeiaetqfr7pdflqdszo4muxoevyzx5j5euehzt4mtkj4lytgnqaneqq",
+        "updateCount": 484,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "dotcatalog": {
@@ -663,9 +663,9 @@
         "live": "alive"
       },
       "dotmetrics": {
-        "contenthash": "bafybeian657xvkgyrkdbqfl7gum35ql5nu77bes5hrn6bsqjpoq3laundu",
-        "updateCount": 96,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeih4h5vyc4xbqsnge2ufu4e332ca4zcip5ipusfcc6ozsryoqv4d3e",
+        "updateCount": 97,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "dotnote-demo": {
@@ -1175,9 +1175,9 @@
         "live": "alive"
       },
       "openpetition": {
-        "contenthash": "bafybeies24k5lsqyq7zvq63hyra6daoivyrevcelcwlulsrdzuhjv33eqq",
-        "updateCount": 17,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeidcuial4rqrattxpgcib4gtfywwvbhfc6l22m5coyjlomqszm4x3e",
+        "updateCount": 18,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "openraonchain": {
@@ -1234,15 +1234,15 @@
         "live": "alive"
       },
       "peoplebook": {
-        "contenthash": "bafybeig3kyl5v46ieyuyeyecg3kpjgx2bjrgj6opkqxgjklys2qfg2hp3u",
-        "updateCount": 96,
-        "changedAt": 1797235738,
+        "contenthash": "bafybeihbwkkl4cjlnfyqadzwjlkkwlucsmwgww5jkdbq2nfxzcofz4ev2u",
+        "updateCount": 97,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "peoplewiki": {
-        "contenthash": "bafybeigbvilpeht7lk3h5nm4hjhjas64vgctcwrfjj53vzcuqyoucbjxhq",
-        "updateCount": 10,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeig7zvcycbquizkeiutrohqmwdqperubwofkvnlhz6y55j5v2qwo6u",
+        "updateCount": 11,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "perantoapp": {
@@ -1514,9 +1514,9 @@
         "live": "unknown"
       },
       "thebutton": {
-        "contenthash": "bafybeieapjyw5bmkpiehk7s4muczdats67znd55bdr2dqlycvfqtu7ic5a",
-        "updateCount": 16,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeifrkrtw4l422rrdirzrmcz26gzt5senty6jf5mxux3opkaugslgem",
+        "updateCount": 17,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "thepipersguild": {
@@ -1556,9 +1556,9 @@
         "live": "alive"
       },
       "truereviews": {
-        "contenthash": "bafybeib43rm4mwqyom6igshiana72zp73ilp3bgrhxj2wrjvfpom7p3ghm",
-        "updateCount": 16,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeihx44c5ntzieaviyovymsr7qzclekxu5jnhyoj6rxlllszn3nrgne",
+        "updateCount": 17,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "trustgraph": {
@@ -1705,9 +1705,9 @@
         "live": "unknown"
       },
       "wudcommunity": {
-        "contenthash": "bafybeidxpwsc7erwkzgji75hgmqmppi7pyuscuc36nk2v2ecw53lb5jsse",
-        "updateCount": 17,
-        "changedAt": 1796684651,
+        "contenthash": "bafybeihq3qpxq3zgjepcav3mxrecyfjxsmmbemrbgbpnn4esw4jlymuniq",
+        "updateCount": 18,
+        "changedAt": 1797312317,
         "live": "alive"
       },
       "wwwwwwwww": {
