@@ -1,11 +1,11 @@
 {
-  "measuredAt": 1797312072,
-  "headBlock": 17045846,
+  "measuredAt": 1797384156,
+  "headBlock": 17081354,
   "windowBlocks": 151,
   "windowSeconds": 312,
   "contractEvents": 8,
   "activeContracts": 4,
-  "contractCalls": 7,
+  "contractCalls": 12,
   "topCaller": {
     "address": "0x216db17653c22dcb9a4d387b1e45f57102a30ca7",
     "calls": 6,
@@ -31,7 +31,7 @@
     }
   ],
   "perContract": {
-    "headBlock": 17045846,
+    "headBlock": 17081354,
     "windowBlocks": 151,
     "windowSeconds": 312,
     "events": {
