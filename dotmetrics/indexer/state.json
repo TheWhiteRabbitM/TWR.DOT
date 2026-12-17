@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15408833,
-  "updatedAt": "2026-12-17T09:59:06.238Z",
+  "lastBlock": 15414833,
+  "updatedAt": "2026-12-17T16:42:45.286Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [],
@@ -14,7 +14,7 @@
     "publishedAt": "2026-08-23T07:15:23.605Z"
   },
   "liveness": {
-    "updatedAt": "2026-12-17T10:07:12.000Z",
+    "updatedAt": "2026-12-17T16:50:28.000Z",
     "confirmRuns": 2,
     "state": {
       "ajedreztest01": "alive",
@@ -256,7 +256,7 @@
     ]
   },
   "changes": {
-    "updatedAt": "2026-12-17T10:07:12.000Z",
+    "updatedAt": "2026-12-17T16:50:28.000Z",
     "bootstrapped": true,
     "names": {
       "aaaaaaaaa": {
