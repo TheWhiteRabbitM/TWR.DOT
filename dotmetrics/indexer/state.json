@@ -1,6 +1,6 @@
 {
-  "lastBlock": 15648833,
-  "updatedAt": "2026-12-26T20:59:44.852Z",
+  "lastBlock": 15654833,
+  "updatedAt": "2026-12-27T00:56:18.939Z",
   "registry": "0x527b08a640b527a3dae0c4be04d7344e430b6e50",
   "rpc": "wss://asset-hub-paseo-rpc.n.dwellir.com",
   "pending": [
@@ -402,6 +402,7 @@
     "t8lz",
     "t9kz",
     "tawe",
+    "techtava-party",
     "test",
     "tetris-bulletin",
     "the-nicotine",
